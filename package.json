@@ -3,6 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "description": "DON'T LOOK BACK: The AI That Hunts You — 3D survival horror game with adaptive AI and co-op multiplayer",
   "scripts": {
     "dev": "vite",
